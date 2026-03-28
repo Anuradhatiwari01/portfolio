@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anuradha Tiwari — Aspiring Software Engineer. Portfolio showcasing full-stack projects, ML, and systems work.">
+  <title>Anuradha Tiwari | Software Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo">AT</a>
+      <button type="button" class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#resume" class="nav__link">Resume</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__layout">
+        <div class="hero__visual reveal">
+          <!-- Add your photo as profile.jpg next to index.html (square image works best). -->
+          <figure class="profile-photo">
+            <img
+              src="profile.jpeg"
+              alt="Anuradha Tiwari, software engineer"
+              width="320"
+              height="320"
+              decoding="async"
+              fetchpriority="high"
+            >
+          </figure>
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">Hello, I'm</p>
+          <h1 class="hero__title reveal" data-delay="60">ANURADHA TIWARI</h1>
+          <p class="hero__role reveal" data-delay="120">Aspiring Software Engineer / Full Stack Developer</p>
+          <p class="hero__intro reveal" data-delay="180">
+            I build scalable web applications and intelligent systems using Java, Python, and modern web technologies.
+          </p>
+          <div class="hero__actions reveal" data-delay="240">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About</h2>
+        <p class="section__lead reveal" data-delay="80">
+          A focused computer science student who enjoys turning complex problems into reliable software.
+        </p>
+        <div class="about__card card reveal" data-delay="120">
+          <p>
+            I'm pursuing a <strong>B.Tech in Computer Science</strong> and invest deeply in
+            <strong>data structures and algorithms</strong>, backend engineering, and the foundations of
+            <strong>machine learning</strong>. I care about clear architecture, measurable outcomes, and
+            shipping code that solves real problems—not just passing tests.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <p class="section__lead reveal" data-delay="80">
+          Selected work spanning real-time systems, ML pipelines, language tooling, and interactive learning.
+        </p>
+        <div class="projects__grid">
+
+          <article class="project-card reveal">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Real-Time Chat Application</h3>
+              <p class="project-card__desc">
+                A multi-user messaging platform with live delivery over WebSockets and a structured STOMP layer on Spring Boot—designed for predictable fan-out and a calm, responsive chat UI across screen sizes.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies">
+                <li>Spring Boot</li>
+                <li>WebSocket</li>
+                <li>STOMP</li>
+                <li>Java</li>
+              </ul>
+            </div>
+            <div class="project-card__footer">
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Customer Purchase Prediction</h3>
+              <p class="project-card__desc">
+                An end-to-end classification workflow using logistic regression: curated features, scaling, train/test discipline, and evaluated metrics—exposed through a Flask interface for instant predictions on new inputs.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>Logistic Regression</li>
+                <li>Flask</li>
+                <li>scikit-learn</li>
+              </ul>
+            </div>
+            <div class="project-card__footer">
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__body">
+              <h3 class="project-card__title">CALC Interpreter</h3>
+              <p class="project-card__desc">
+                A compact language engine in Java that parses executable scripts with variables, loops, and conditionals—turning mathematical and control-flow notation into deterministic execution traces.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies">
+                <li>Java</li>
+                <li>Parsing</li>
+                <li>Interpreters</li>
+              </ul>
+            </div>
+            <div class="project-card__footer">
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__body">
+              <h3 class="project-card__title">SortVision</h3>
+              <p class="project-card__desc">
+                A step-by-step sorting visualizer where a Python backend emits ordered “states” of an array so learners can replay how comparisons and swaps evolve—interaction-first, not slide-deck learning.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>Algorithms</li>
+                <li>Visualization</li>
+              </ul>
+            </div>
+            <div class="project-card__footer">
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__body">
+              <h3 class="project-card__title">LinkedIn Network Analysis</h3>
+              <p class="project-card__desc">
+                Graph exploration on professional connection data to surface high-centrality profiles and track how the network expands over time—useful intuition for influence and reach in linked structures.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>Network Analysis</li>
+                <li>Data Analysis</li>
+              </ul>
+            </div>
+            <div class="project-card__footer">
+              <a href="#" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="btn btn--small btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <p class="section__lead reveal" data-delay="80">Tools and stacks I use to design, build, and evaluate software.</p>
+        <div class="skills__grid">
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Languages</h3>
+            <ul class="skill-group__list">
+              <li>Java</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Web</h3>
+            <ul class="skill-group__list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>REST APIs</li>
+              <li>FastAPI</li>
+              <li>Spring Boot</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Database</h3>
+            <ul class="skill-group__list">
+              <li>MySQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal">
+            <h3 class="skill-group__title">Tools</h3>
+            <ul class="skill-group__list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Postman</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievement -->
+    <section class="education section" id="education">
+      <div class="container">
+        <h2 class="section__title reveal">Education</h2>
+        <div class="education__layout">
+          <div class="education__main card reveal">
+            <h3 class="education__degree">B.Tech Computer Science</h3>
+            <p class="education__school">Sitare University</p>
+            <p class="education__meta">Expected <strong>2027</strong> · GPA <strong>7.0</strong></p>
+          </div>
+          <aside class="education__badge card reveal" data-delay="100">
+            <h3 class="education__badge-title">Achievement</h3>
+            <p><strong>100% B.Tech Scholarship</strong> — Sitare Foundation</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section class="resume section" id="resume">
+      <div class="container">
+        <h2 class="section__title reveal">Resume</h2>
+        <p class="section__lead reveal" data-delay="80">
+          A concise overview of my experience, education, and projects. Download the PDF for recruiters and applications.
+        </p>
+        <div class="resume__card card reveal" data-delay="120">
+          <div class="resume__row">
+            <div class="resume__info">
+              <p class="resume__filename">Anuradha_Tiwari_Resume.pdf</p>
+              <p class="resume__hint">Place your file at <code class="resume__path">assets/resume.pdf</code> (same name), then refresh this page.</p>
+            </div>
+            <div class="resume__actions">
+              <a
+                class="btn btn--primary"
+                href="assets/resume.pdf"
+                download="Anuradha_Tiwari_Resume.pdf"
+              >
+                Download PDF
+              </a>
+              <a
+                class="btn btn--outline"
+                href="assets/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in new tab
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <p class="section__lead reveal" data-delay="80">I'm open to internships, collaborations, and thoughtful conversations about engineering.</p>
+        <div class="contact__grid reveal" data-delay="120">
+          <a class="contact__link card" href="mailto:anuradhatiwari2401@gmail.com">
+            <span class="contact__label">Email</span>
+            
+          </a>
+          <a class="contact__link card" href="https://www.linkedin.com/in/anuradha-tiwari-529056329/" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">LinkedIn</span>
+            
+          </a>
+          <a class="contact__link card" href="https://github.com/Anuradhatiwari01" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">GitHub</span>
+          
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Anuradha Tiwari. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
